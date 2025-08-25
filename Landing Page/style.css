@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+header {
+  background: url("./img/bg-hero-1.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 100px; /* top/bottom  right/left  */
+  background-color: #fff;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.links {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style-type: none;
+}
+.links li {
+  height: 100%;
+  border-right: 1px solid #eee;
+  border-left: 1px solid #eee;
+}
+.links .active {
+  background-color: rgb(241, 119, 140);
+  color: #fff;
+}
+.links a {
+  padding: 50px 35px;
+  display: inline-block;
+  height: 100%;
+  text-decoration: none;
+  color: #111;
+  font-weight: 200;
+}
+.links li:hover,
+.links a:hover {
+  cursor: pointer;
+  color: white;
+  background-color: rgb(241, 119, 140);
+}
+
+.hero {
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+form {
+  background-color: rgb(255, 255, 255);
+  max-width: 70%;
+  padding: 30px 30px;
+  position: absolute;
+  top: -350px;
+  left: 15%;
+}
+form input {
+  padding: 10px 20px;
+}
+.box-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 10px 0px;
+}
+.box-1 input {
+  width: 250px;
+}
+.box-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 20px 0px;
+}
+.box-2 input {
+  width: 190px;
+}
+.box-2 button {
+  padding: 10px 20px;
+  background-color: rgb(241, 119, 140);
+  color: white;
+  border: none;
+}
+.box-3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin: 10px 0px;
+  font-size: 15px;
+}
+.redish {
+  color: rgb(245, 41, 75);
+}
+.btn-1:hover {
+  background-color: rgb(245, 41, 75);
+}
+.help-section {
+  background-color: rgb(245, 41, 75);
+  padding: 30px 0px;
+}
+
+.container-2 {
+  /* margin: 50px auto; */
+  text-align: center;
+  color: white;
+  font-size: 20px;
+}
+.container-2 p {
+  padding: 20px 30px;
+}
+.btn {
+  background-color: rgb(245, 41, 75);
+  color: #eee;
+  padding: 10px;
+  border: 2px solid white;
+}
+.btn:hover {
+  background-color: #eee;
+  color: red;
+  transition: 0.5s ease;
+}
+.features {
+  display: flex;
+  gap: 10px;
+  padding: 40px;
+  justify-content: space-between;
+  background-color: rgba(255, 255, 255, 0.123);
+}
+
+.feature-box {
+  background-color: rgba(255, 255, 255, 0.123);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+.feature-box i {
+  color: rgb(245, 41, 75);
+  font-size: 40px;
+  padding: 30px 40px;
+}
+
+.feature-box h3 {
+  color: rgb(245, 41, 75);
+  font-size: 20px;
+  padding: 10px 0px;
+}
+.feature-box h5 {
+  color: rgb(245, 41, 75);
+  font-size: 20px;
+  padding: 10px 0px;
+}
+.feature-box p {
+  color: rgba(0, 0, 0, 0.452);
+  font-size: 20px;
+  padding: 10px 0px;
+}
+
+.bottom {
+  background-color: rgb(187, 187, 187);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding: 30px;
+}
+.bottom img {
+  max-width: 100%;
+}
+.div-1 {
+  width: 350px;
+  background-color: white;
+  padding: 10px;
+}
+.div-2 {
+  width: 350px;
+  background-color: white;
+  padding: 10px;
+}
+.div-3 {
+  width: 350px;
+  background-color: white;
+  padding: 10px;
+}
+.txt {
+  background-color: rgb(245, 41, 75);
+}
+.text-plus {
+  display: flex;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+  background-color: rgb(179, 179, 179);
+  margin-top: 20px;
+}
+.t2 {
+  margin-top: 40px;
+  margin-right: 40px;
+}
+.btmline {
+  display: flex;
+  justify-content: space-between;
+}
+.asia {
+  margin-top: 300px;
+  margin-left: 50px;
+}
+.asia p {
+  font-size: 30px;
+}
+.bold {
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.btm-23 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.cu-content {
+  width: 400px;
+}
+footer {
+  padding: 20px;
+  text-align: center;
+  background: rgba(0, 0, 255, 0.753);
+  color: white;
+}
+.conlusion {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  background-image: url(./img/bg-img-3.jpg);
+}
+.btm-34 {
+  border: none;
+  padding: 20px 30px;
+  width: 400px;
+  background-color: white;
+}
+.btm-34 input {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px 20px;
+  background-color: rgb(218, 218, 218);
+  border: none;
+}
+.btm-34 button {
+  margin-top: 10px;
+  padding: 10px 20px;
+}
+
+.send{
+   background-color: rgb(245, 41, 75);
+   border: none;
+}
